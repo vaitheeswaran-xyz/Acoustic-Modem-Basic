@@ -1,0 +1,14 @@
+# NXP SDK (large, installed separately: see README.md)
+/mcuxsdk/
+# build output
+**/armgcc/debug/
+**/armgcc/release/
+# machine-specific files written by the MCUXpresso VS Code extension
+**/__repo__/
+**/.vscode/
+**/mcux_include.json
+# Python
+__pycache__/
+# local
+/backup-*.tar.gz
+/*.wav
