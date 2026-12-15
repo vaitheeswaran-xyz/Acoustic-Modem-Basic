@@ -1,0 +1,3 @@
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/armgcc/debug/CMakeFiles/pdm_interrupt.elf.dir
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/armgcc/debug/CMakeFiles/edit_cache.dir
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/armgcc/debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,4 @@
+/home/whytea/Projects/Acoustic Modem/mcuxsdk/core/devices/MCXN236/drivers/./fsl_clock.h:1140:20:CLOCK_EnableClock	24	static
+/home/whytea/Projects/Acoustic Modem/mcuxsdk/core/devices/MCXN236/../../drivers/port/./fsl_port.h:360:20:PORT_SetPinConfig	32	static
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/pin_mux.c:35:6:BOARD_InitBootPins	8	static
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/pin_mux.c:65:6:BOARD_InitPins	24	static

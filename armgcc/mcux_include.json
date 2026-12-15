@@ -1,0 +1,36 @@
+{
+  "version": 7,
+  "cmakeMinimumRequired": {
+    "major": 3
+  },
+  "configurePresets": [
+    {
+      "name": "debug-env",
+      "displayName": "debug-env",
+      "hidden": true,
+      "environment": {
+        "ARMGCC_DIR": "/home/whytea/.mcuxpressotools/arm-gnu-toolchain-14.2.rel1-x86_64-arm-none-eabi",
+        "SdkRootDirPath": "/home/whytea/Projects/Acoustic Modem/mcuxsdk",
+        "POSTPROCESS_UTILITY": "/home/whytea/.mcuxpressotools/mcux-fixelf-14.2.2/mcux-fixelf",
+        "MCUX_VENV_PATH": "/home/whytea/.mcuxpressotools/.mcux-venv-3.12/bin",
+        "PATH": "$env{MCUX_VENV_PATH}${pathListSep}$penv{PATH}",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      },
+      "cacheVariables": {}
+    },
+    {
+      "name": "release-env",
+      "displayName": "release-env",
+      "hidden": true,
+      "environment": {
+        "ARMGCC_DIR": "/home/whytea/.mcuxpressotools/arm-gnu-toolchain-14.2.rel1-x86_64-arm-none-eabi",
+        "SdkRootDirPath": "/home/whytea/Projects/Acoustic Modem/mcuxsdk",
+        "POSTPROCESS_UTILITY": "/home/whytea/.mcuxpressotools/mcux-fixelf-14.2.2/mcux-fixelf",
+        "MCUX_VENV_PATH": "/home/whytea/.mcuxpressotools/.mcux-venv-3.12/bin",
+        "PATH": "$env{MCUX_VENV_PATH}${pathListSep}$penv{PATH}"
+      },
+      "cacheVariables": {}
+    }
+  ],
+  "buildPresets": []
+}

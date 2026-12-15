@@ -1,0 +1,4 @@
+/home/whytea/Projects/Acoustic Modem/mcuxsdk/core/CMSIS/Core/Include/./core_cm33.h:2587:22:__NVIC_SetPriority	16	static
+/home/whytea/Projects/Acoustic Modem/mcuxsdk/core/CMSIS/Core/Include/./core_cm33.h:3140:26:SysTick_Config	16	static
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/phase2_main.c:21:6:SysTick_Handler	4	static
+/home/whytea/Projects/Acoustic Modem/firemware_rx/frdmmcxn236_pdm_interrupt/phase2_main.c:26:5:main	88	static
